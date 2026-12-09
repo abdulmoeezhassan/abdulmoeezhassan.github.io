@@ -309,8 +309,8 @@
   const agentsEl = $("#agents");
   const agentsLog = $("#agentsLog");
   const flow = [
-    ["sales", "Qualifying lead", "sales · new lead scored 87, booking a call"],
-    ["ops", "Scheduling job", "sales → ops · handoff: booked call, create job"],
+    ["sales", "Qualifying lead", "sales · new lead qualified, booking a call"],
+    ["ops", "Scheduling job", "sales → ops · booked call, create job"],
     ["marketing", "Drafting campaign", "ops → marketing · add customer to nurture sequence"],
     ["success", "Sending check-in", "marketing → success · onboarding email queued"],
     ["sales", "Upsell review", "success → sales · client happy, flag upsell"],
@@ -321,11 +321,18 @@
       const [who, task, log] = flow[k % flow.length];
       $$(".agent", agentsEl).forEach((a) => {
         const on = a.dataset.agent === who;
-        a.classList.toggle("is-busy", on);
-        if (on) $("span", a).textContent = task;
+        a.classList.remove("is-busy");
+        if (on) {
+          void a.offsetWidth; // restart the progress bar
+          a.classList.add("is-busy");
+          $(".agent__task", a).textContent = task;
+        }
       });
-      agentsLog.textContent = log;
-      agentsLog.classList.remove("enter"); void agentsLog.offsetWidth; agentsLog.classList.add("enter");
+      const [route, ...rest] = log.split(" · ");
+      const li = document.createElement("li");
+      li.innerHTML = `<b>${route}</b>${rest.join(" · ")}`;
+      agentsLog.prepend(li);
+      while (agentsLog.children.length > 3) agentsLog.lastElementChild.remove();
       k++;
     };
     tick();

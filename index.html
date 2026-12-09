@@ -242,26 +242,53 @@
         <article class="project reveal">
           <div data-tilt="4" class="project__visual project__visual--a" aria-hidden="true">
             <div class="mock">
-              <div class="mock__bar"><i></i><i></i><i></i><small>wedoai sentinel · agent team</small></div>
-              <div class="agents" id="agents">
-                <div class="agent" data-agent="sales"><b>Sales</b><span>Qualifying lead</span></div>
-                <div class="agent" data-agent="marketing"><b>Marketing</b><span>Drafting campaign</span></div>
-                <div class="agent" data-agent="ops"><b>Operations</b><span>Scheduling job</span></div>
-                <div class="agent" data-agent="success"><b>Client Success</b><span>Sending check-in</span></div>
-                <p class="agents__log mono" id="agentsLog">sales → ops · handoff: new booking</p>
+              <div class="mock__bar"><i></i><i></i><i></i><small>wedoai sentinel · agent team</small><span class="mock__status"><i></i>4 agents online</span></div>
+              <div class="sentinel" id="agents">
+                <div class="agents__grid">
+                  <div class="agent agent--sales" data-agent="sales">
+                    <span class="agent__ico">S</span>
+                    <span class="agent__txt"><b>Sales</b><span class="agent__task">Qualifying lead</span></span>
+                    <i class="agent__bar"></i>
+                  </div>
+                  <div class="agent agent--marketing" data-agent="marketing">
+                    <span class="agent__ico">M</span>
+                    <span class="agent__txt"><b>Marketing</b><span class="agent__task">Drafting campaign</span></span>
+                    <i class="agent__bar"></i>
+                  </div>
+                  <div class="agent agent--ops" data-agent="ops">
+                    <span class="agent__ico">O</span>
+                    <span class="agent__txt"><b>Operations</b><span class="agent__task">Scheduling job</span></span>
+                    <i class="agent__bar"></i>
+                  </div>
+                  <div class="agent agent--success" data-agent="success">
+                    <span class="agent__ico">C</span>
+                    <span class="agent__txt"><b>Client Success</b><span class="agent__task">Sending check-in</span></span>
+                    <i class="agent__bar"></i>
+                  </div>
+                </div>
+                <div class="agents__feed">
+                  <p class="mono agents__feed-head">Handoffs</p>
+                  <ul id="agentsLog"><li><b>sales → ops</b> new booking</li></ul>
+                </div>
               </div>
             </div>
           </div>
           <div class="project__info">
             <p class="mono project__kicker">Agentic AI · Multi-agent system</p>
             <h3>WedoAI Sentinel</h3>
-            <p>A team of AI agents that runs the day-to-day of a business. Each agent owns one function, and they hand work to each other the way a real team would.</p>
+            <p class="project__lede">A multi-agent AI system where each agent owns one part of running a business: sales, marketing, operations and client success.</p>
+            <dl class="spec">
+              <div><dt class="mono">What it does</dt><dd>Covers the day-to-day work a small team usually splits across four roles, so leads, campaigns, scheduling and client care keep moving without someone chasing every step.</dd></div>
+              <div><dt class="mono">How it works</dt><dd>Each agent is specialised for one function. When a task belongs to another function, it is handed to that agent, so a qualified lead can turn into a scheduled job, a campaign contact and a client check-in.</dd></div>
+            </dl>
+            <p class="mono spec__label">The agents</p>
             <ul class="project__points">
               <li><strong>Sales agent:</strong> qualifies leads and moves them through the pipeline</li>
               <li><strong>Marketing agent:</strong> plans and drafts campaigns and content</li>
               <li><strong>Operations agent:</strong> handles scheduling, tasks and internal workflows</li>
               <li><strong>Client success agent:</strong> onboarding, check-ins and follow-ups</li>
             </ul>
+            <ul class="chips" aria-label="Built with"><li>Multi-agent system</li><li>AI agents</li><li>Agent handoffs</li></ul>
           </div>
         </article>
 
@@ -275,14 +302,21 @@
           <div class="project__info">
             <p class="mono project__kicker">MCP · Cloudflare Workers · RAG</p>
             <h3>Nova</h3>
-            <p>An AI assistant connected to the tools a team already works in, through an MCP server deployed on Cloudflare. It can read, search and act across email and project management from one place.</p>
+            <p class="project__lede">An AI assistant that works inside the tools a team already uses, powered by an MCP server deployed on Cloudflare.</p>
+            <dl class="spec">
+              <div><dt class="mono">What it does</dt><dd>You ask in plain language and Nova searches, reads and acts across email and project management, for example summarising client emails and turning them into Asana tasks.</dd></div>
+              <div><dt class="mono">How it works</dt><dd>The MCP server exposes tools for Gmail, Outlook, Asana and more, and Nova calls those tools to fetch and update data. A vector store built on Cloudflare Workers indexes content for semantic search, so Nova finds related emails and context by meaning, not only by keywords.</dd></div>
+            </dl>
+            <p class="mono spec__label">Highlights</p>
             <ul class="project__points">
               <li>MCP server deployed on Cloudflare</li>
-              <li>Integrations with Gmail, Outlook, Asana and more</li>
-              <li>Vector store built on Cloudflare Workers for semantic search and retrieval</li>
+              <li>Gmail, Outlook and Asana integrations, with more tools connected the same way</li>
+              <li>Vector store on Cloudflare Workers for semantic search and retrieval</li>
             </ul>
+            <ul class="chips" aria-label="Built with"><li>MCP</li><li>Cloudflare Workers</li><li>Vector search</li><li>Gmail</li><li>Outlook</li><li>Asana</li></ul>
           </div>
         </article>
+
         <article class="project reveal">
           <div data-tilt="4" class="project__visual project__visual--a" aria-hidden="true">
             <div class="mock">
@@ -297,12 +331,18 @@
           <div class="project__info">
             <p class="mono project__kicker">SaaS · Full-stack · AI</p>
             <h3>Subdesk</h3>
-            <p>An agency workspace that puts every client in one place, with an AI copilot that drafts the work and a team that signs off on it.</p>
+            <p class="project__lede">An agency workspace that keeps every client in one place, with an AI copilot that drafts the work and a team that approves it.</p>
+            <dl class="spec">
+              <div><dt class="mono">What it does</dt><dd>Gives an agency one desk for all of its clients: briefs, drafts, approvals and automations, under the agency's own brand.</dd></div>
+              <div><dt class="mono">How it works</dt><dd>The AI copilot drafts briefs and content, which land in an approval queue so a person signs off before anything goes out. Repeatable work runs through Flows, a crash-safe visual automation engine.</dd></div>
+            </dl>
+            <p class="mono spec__label">Highlights</p>
             <ul class="project__points">
-              <li>Human-in-the-loop AI copilot: briefs, drafts and an approval queue</li>
-              <li>Crash-safe visual automation engine ("Flows")</li>
+              <li>Human-in-the-loop AI copilot with an approval queue</li>
+              <li>Crash-safe visual automation engine (Flows)</li>
               <li>White-label theming so each agency can ship it under its own brand</li>
             </ul>
+            <ul class="chips" aria-label="Built with"><li>Full-stack</li><li>AI copilot</li><li>Automation engine</li><li>White-label</li></ul>
           </div>
         </article>
 
@@ -317,15 +357,20 @@
           <div class="project__info">
             <p class="mono project__kicker">AI voice · Vapi · Telephony</p>
             <h3>Callyniq</h3>
-            <p>An AI receptionist that picks up every call, qualifies the caller while they talk and books the job onto the calendar, around the clock.</p>
+            <p class="project__lede">An AI voice receptionist that answers calls, qualifies callers and books appointments, around the clock.</p>
+            <dl class="spec">
+              <div><dt class="mono">What it does</dt><dd>Makes sure no call goes unanswered: callers talk to an AI receptionist that understands what they need and gets them booked in.</dd></div>
+              <div><dt class="mono">How it works</dt><dd>Built on Vapi with telephony for natural voice conversations. During the call it qualifies the caller, routes the lead and writes the appointment straight to the calendar.</dd></div>
+            </dl>
+            <p class="mono spec__label">Highlights</p>
             <ul class="project__points">
               <li>Natural voice conversations on Vapi + telephony</li>
               <li>Real-time lead qualification and routing</li>
               <li>Appointments written straight to the calendar</li>
             </ul>
+            <ul class="chips" aria-label="Built with"><li>Vapi</li><li>Telephony</li><li>Voice AI</li><li>Calendar booking</li></ul>
           </div>
         </article>
-
       </div>
     </section>
 
