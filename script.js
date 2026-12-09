@@ -305,6 +305,65 @@
     return { stop: () => clearInterval(id) };
   });
 
+  /* WedoAI: agents pick up work and hand it to each other */
+  const agentsEl = $("#agents");
+  const agentsLog = $("#agentsLog");
+  const flow = [
+    ["sales", "Qualifying lead", "sales · new lead scored 87, booking a call"],
+    ["ops", "Scheduling job", "sales → ops · handoff: booked call, create job"],
+    ["marketing", "Drafting campaign", "ops → marketing · add customer to nurture sequence"],
+    ["success", "Sending check-in", "marketing → success · onboarding email queued"],
+    ["sales", "Upsell review", "success → sales · client happy, flag upsell"],
+  ];
+  whenVisible(agentsEl, () => {
+    let k = 0;
+    const tick = () => {
+      const [who, task, log] = flow[k % flow.length];
+      $$(".agent", agentsEl).forEach((a) => {
+        const on = a.dataset.agent === who;
+        a.classList.toggle("is-busy", on);
+        if (on) $("span", a).textContent = task;
+      });
+      agentsLog.textContent = log;
+      agentsLog.classList.remove("enter"); void agentsLog.offsetWidth; agentsLog.classList.add("enter");
+      k++;
+    };
+    tick();
+    const id = setInterval(tick, 2200);
+    return { stop: () => clearInterval(id) };
+  });
+
+  /* Nova: MCP tool calls streaming in a terminal */
+  const term = $("#novaTerm");
+  const session = [
+    ["u", "Summarise unread client emails and add follow-ups to Asana"],
+    ["t", "gmail.search  is:unread label:clients"],
+    ["t", "outlook.search  folder:inbox unread:true"],
+    ["ok", "14 emails found across 2 inboxes"],
+    ["t", "vector.query  \"open client requests\"  top_k=5"],
+    ["ok", "5 related threads retrieved"],
+    ["t", "asana.create_task  ×3  project:Client Follow-ups"],
+    ["ok", "3 tasks created, summary ready"],
+  ];
+  whenVisible(term, () => {
+    let k = 0, alive = true, tid;
+    const next = () => {
+      if (!alive) return;
+      if (k === 0) term.innerHTML = "";
+      $$(".cur", term).forEach((n) => n.classList.remove("cur"));
+      if (k >= session.length) { k = 0; tid = setTimeout(next, 2400); return; }
+      const [cls, text] = session[k++];
+      const p = document.createElement("p");
+      p.className = cls + " cur";
+      p.textContent = text;
+      term.append(p);
+      while (term.children.length > 9) term.firstElementChild.remove();
+      tid = setTimeout(next, cls === "u" ? 1300 : 750);
+    };
+    next();
+    return { stop: () => { alive = false; clearTimeout(tid); } };
+  });
+
   /* Callyniq: scripted live call */
   const chat = $("#chat");
   const wave = $(".wave");

@@ -558,3 +558,33 @@ em { font-style: normal; font-weight: inherit; color: var(--terracotta); backgro
 }
 .project__visual--c { aspect-ratio: auto; min-height: 380px; }
 .project__visual--c .mock__chat { min-height: 220px; }
+
+/* WedoAI agent team */
+.agents { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 18px; }
+.agent { position: relative; padding: 12px 12px 12px 30px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); transition: border-color .4s, box-shadow .4s, transform .4s var(--ease); }
+.agent::before { content: ""; position: absolute; left: 12px; top: 16px; width: 8px; height: 8px; border-radius: 50%; background: var(--line-strong); transition: background .3s; }
+.agent b { display: block; font-size: .82rem; font-weight: 600; }
+.agent span { display: block; font-family: var(--font-mono); font-size: .6rem; text-transform: uppercase; color: var(--taupe); margin-top: 2px; }
+.agent.is-busy { border-color: rgba(2,132,199,.55); box-shadow: 0 0 0 4px rgba(56,189,248,.15); transform: translateY(-2px); }
+.agent.is-busy::before { background: #10b981; animation: blink 1s infinite; }
+.agent.is-busy span::after { content: "…"; }
+.agents__log { grid-column: 1 / -1; margin: 4px 0 0; padding: 9px 12px; border-radius: 8px; background: var(--ink); color: #7dd3fc; font-size: .66rem; text-transform: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.agents__log.enter { animation: rowIn .5s var(--ease); }
+
+/* Nova MCP terminal */
+.mock--term { background: #0b1220; }
+.mock--term .mock__bar { border-color: rgba(255,255,255,.08); }
+.mock--term .mock__bar i { background: rgba(255,255,255,.2); }
+.mock--term .mock__bar small { color: rgba(255,255,255,.5); }
+.term { height: 230px; padding: 14px 16px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; gap: 5px; font-family: var(--font-mono); font-size: .7rem; line-height: 1.45; color: #cbd5e1; }
+.term p { margin: 0; animation: bubble .35s var(--ease) both; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.term .u { color: #fff; }
+.term .u::before { content: "› "; color: var(--teal); }
+.term .t { color: #7dd3fc; }
+.term .t::before { content: "⚙ "; }
+.term .ok { color: #5eead4; }
+.term .ok::before { content: "✓ "; }
+.term .cur::after { content: "▍"; color: var(--teal); animation: blink 1s steps(1) infinite; }
+.tools__grid--3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 960px) { .tools__grid--3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .tools__grid--3 { grid-template-columns: 1fr; } }
