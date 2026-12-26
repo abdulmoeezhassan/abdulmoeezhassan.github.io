@@ -658,3 +658,15 @@ em { font-style: normal; font-weight: inherit; color: var(--terracotta); backgro
 .mock__bar small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 @media (max-width: 600px) { .agent .agent__ico { font-size: .78rem; } }
 @media (max-width: 600px) { .agent__txt b { white-space: normal; line-height: 1.2; } }
+
+/* Nav: more links now, collapse earlier */
+@media (max-width: 1100px) { .nav__links { gap: 22px; font-size: .9rem; } }
+@media (max-width: 920px) {
+  .nav__toggle { display: block; z-index: 2; }
+  .nav__links {
+    position: fixed; inset: 0; flex-direction: column; justify-content: center; gap: 28px;
+    background: var(--paper); font-size: 1.6rem;
+    opacity: 0; pointer-events: none; transition: opacity .35s var(--ease);
+  }
+  .nav__links.is-open { opacity: 1; pointer-events: auto; }
+}

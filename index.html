@@ -48,6 +48,8 @@
       "Make",
       "Zapier",
       "AI Agents",
+      "AI calling agents",
+      "GoHighLevel",
       "Multi-agent systems",
       "Model Context Protocol (MCP)",
       "Cloudflare Workers",
@@ -81,7 +83,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300..800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=20261226" />
 </head>
 <body>
   <div class="progress" aria-hidden="true"></div>
@@ -92,7 +94,9 @@
     <nav class="nav__links" id="navLinks">
       <a href="#about">About</a>
       <a href="#services">Services</a>
-      <a href="#work">Work</a>
+      <a href="#pipeline">GHL case study</a>
+      <a href="#integrations">Integrations</a>
+      <a href="#work">AI work</a>
       <a href="#experience">Experience</a>
       <a href="#contact" class="nav__cta" data-magnetic>Let's talk</a>
     </nav>
@@ -115,13 +119,13 @@
             that just work.
           </h1>
           <p class="hero__lede reveal">
-            Full-stack engineer building AI agents and automation. I ship multi-agent systems,
-            MCP servers on Cloudflare and the automations behind growing businesses, and when
-            a tool can't do something natively, I build the missing piece.
+            GoHighLevel &amp; AI automation specialist. I build GHL pipelines, funnels and workflows,
+            Zapier, Make and n8n automations, and AI calling agents that capture, qualify and book
+            leads, and when a tool can't do something natively, I build the missing piece.
           </p>
           <div class="hero__actions reveal">
             <a href="#contact" data-magnetic class="btn btn--blue">Get in touch <span aria-hidden="true">→</span></a>
-            <a href="#work" data-magnetic class="btn btn--ghost">See my work</a>
+            <a href="#pipeline" data-magnetic class="btn btn--ghost">See my work</a>
           </div>
           <ul class="hero__meta reveal">
             <li><strong data-count="2">0</strong><span>+ yrs full-stack</span></li>
@@ -137,7 +141,7 @@
           </div>
           <figcaption class="portrait__tag">
             <span class="mono">FIG. 01</span>
-            <span>Abdul Moeez, Full-stack &amp; AI Engineer</span>
+            <span>Abdul Moeez, GoHighLevel &amp; AI Automation Specialist</span>
           </figcaption>
           <div class="portrait__stamp" aria-hidden="true">
             <svg viewBox="0 0 120 120">
@@ -153,12 +157,8 @@
     <!-- ============ MARQUEE ============ -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
-        <span>JavaScript</span><i>✦</i><span>React</span><i>✦</i><span>Next.js</span><i>✦</i><span>Node.js</span><i>✦</i>
-        <span>n8n</span><i>✦</i><span>Make</span><i>✦</i><span>Zapier</span><i>✦</i>
-        <span>APIs &amp; Webhooks</span><i>✦</i><span>AI Agents</span><i>✦</i><span>MCP</span><i>✦</i><span>Cloudflare Workers</span><i>✦</i><span>Vector Search</span><i>✦</i>
-        <span>JavaScript</span><i>✦</i><span>React</span><i>✦</i><span>Next.js</span><i>✦</i><span>Node.js</span><i>✦</i>
-        <span>n8n</span><i>✦</i><span>Make</span><i>✦</i><span>Zapier</span><i>✦</i>
-        <span>APIs &amp; Webhooks</span><i>✦</i><span>AI Agents</span><i>✦</i><span>MCP</span><i>✦</i><span>Cloudflare Workers</span><i>✦</i><span>Vector Search</span><i>✦</i>
+        <span>GoHighLevel</span><i>✦</i><span>Zapier</span><i>✦</i><span>Make</span><i>✦</i><span>n8n</span><i>✦</i><span>AI Calling Agents</span><i>✦</i><span>Vapi</span><i>✦</i><span>APIs &amp; Webhooks</span><i>✦</i><span>AI Agents</span><i>✦</i><span>MCP</span><i>✦</i><span>React</span><i>✦</i><span>Next.js</span><i>✦</i><span>Node.js</span><i>✦</i>
+        <span>GoHighLevel</span><i>✦</i><span>Zapier</span><i>✦</i><span>Make</span><i>✦</i><span>n8n</span><i>✦</i><span>AI Calling Agents</span><i>✦</i><span>Vapi</span><i>✦</i><span>APIs &amp; Webhooks</span><i>✦</i><span>AI Agents</span><i>✦</i><span>MCP</span><i>✦</i><span>React</span><i>✦</i><span>Next.js</span><i>✦</i><span>Node.js</span><i>✦</i>
       </div>
     </div>
 
@@ -184,7 +184,7 @@
           </p>
           <ul class="about__facts">
             <li><span class="mono">Based in</span> Pakistan · working worldwide</li>
-            <li><span class="mono">Focus</span> AI agents · MCP · Full-stack · Automation</li>
+            <li><span class="mono">Focus</span> GoHighLevel · AI automation · Zapier · AI calling</li>
             <li><span class="mono">Languages</span> English · Urdu</li>
           </ul>
         </div>
@@ -200,46 +200,120 @@
       <div class="services__grid">
         <article class="service reveal">
           <span class="service__num mono">S/01</span>
-          <h3>Full-stack development</h3>
-          <p>React, Next.js and Node apps built to last, from first commit to production.</p>
-          <p class="service__tags mono">React · Next.js · Node · SQL</p>
+          <h3>CRM &amp; GoHighLevel</h3>
+          <p>Pipelines, funnels, calendars and workflows set up cleanly, or rebuilt when they've grown messy, plus integrations when GHL can't do it natively.</p>
+          <p class="service__tags mono">GHL · Workflows · Funnels</p>
         </article>
         <article class="service reveal">
           <span class="service__num mono">S/02</span>
-          <h3>Cloud &amp; serverless</h3>
-          <p>MCP servers, APIs and vector search deployed on Cloudflare Workers, close to users and cheap to run.</p>
-          <p class="service__tags mono">Cloudflare Workers · MCP · APIs</p>
+          <h3>AI automation</h3>
+          <p>Zapier, Make and n8n workflows that connect your tools and kill the busywork.</p>
+          <p class="service__tags mono">Zapier · Make · n8n · Webhooks</p>
         </article>
         <article class="service reveal">
           <span class="service__num mono">S/03</span>
-          <h3>Workflow automation</h3>
-          <p>Connect your tools and kill the busywork with reliable, observable automations.</p>
-          <p class="service__tags mono">n8n · Make · Zapier · Webhooks</p>
+          <h3>AI calling agents</h3>
+          <p>Voice agents that answer every call, qualify the caller and book the appointment.</p>
+          <p class="service__tags mono">Vapi · Telephony · Calendar booking</p>
         </article>
         <article class="service reveal">
           <span class="service__num mono">S/04</span>
-          <h3>AI agents &amp; MCP</h3>
-          <p>Multi-agent systems, MCP servers and voice agents that connect to your tools and do real work.</p>
-          <p class="service__tags mono">Agents · MCP · RAG · Vapi</p>
-        </article>
-        <article class="service reveal">
-          <span class="service__num mono">S/05</span>
           <h3>API integrations</h3>
           <p>Custom connectors between the platforms you already use, with retries and clean data.</p>
           <p class="service__tags mono">REST · OAuth · Sync jobs</p>
         </article>
+        <article class="service reveal">
+          <span class="service__num mono">S/05</span>
+          <h3>AI agents &amp; MCP</h3>
+          <p>Multi-agent systems and MCP servers that connect to your tools and do real work.</p>
+          <p class="service__tags mono">Agents · MCP · RAG</p>
+        </article>
+        <article class="service reveal">
+          <span class="service__num mono">S/06</span>
+          <h3>Full-stack development</h3>
+          <p>Web apps and dashboards built end to end, from first commit to production.</p>
+          <p class="service__tags mono">React · Next.js · Node</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ HVAC PIPELINE ============ -->
+    <section class="section pipeline" id="pipeline">
+      <div class="section__head reveal">
+        <p class="mono-label">03 / GoHighLevel case study: GHL × Make × ServiceTitan</p>
+        <h2 class="section__title wipe">From form fill to <em>booked job</em></h2>
+        <p class="section__lede">An end-to-end lead pipeline for HVAC contractors: qualify in GoHighLevel, book on the calendar, build the job in ServiceTitan, and keep both systems in sync.</p>
+      </div>
+      <div class="rail reveal" aria-hidden="true">
+        <div class="rail__line"><span class="rail__fill"></span><span class="rail__packet"></span></div>
+        <ol class="rail__nodes"><li>Form</li><li>Calendar</li><li>GHL</li><li>Make</li><li>ServiceTitan</li><li>Sync</li></ol>
+      </div>
+      <ol class="steps">
+        <li class="reveal" data-tilt="5"><span class="mono">01</span><h3>Branching intake</h3><p>An eight-step funnel sorts every lead before a human touches it (install vs. service, AC vs. furnace, estimate or not), and each path triggers its own automation.</p></li>
+        <li class="reveal" data-tilt="5"><span class="mono">02</span><h3>Straight onto the calendar</h3><p>The final step is a live calendar with three-hour arrival windows (evenings included). Picking a slot creates the appointment. No phone tag.</p></li>
+        <li class="reveal" data-tilt="5"><span class="mono">03</span><h3>Tag, enroll, hand off</h3><p>The booking fires a GHL workflow that tags the contact and ends in a webhook passing the payload to Make.com.</p></li>
+        <li class="reveal" data-tilt="5"><span class="mono">04</span><h3>38 modules build the job</h3><p>The Make scenario matches the customer, assembles the payload and creates the job in ServiceTitan, routing install, service and maintenance separately.</p></li>
+        <li class="reveal" data-tilt="5"><span class="mono">05</span><h3>Status flows home</h3><p>A scheduled scenario polls ServiceTitan for job and invoice state and updates the GHL opportunity, so the pipeline always reflects reality.</p></li>
+        <li class="reveal" data-tilt="5"><span class="mono">06</span><h3>Self-healing auth</h3><p>ServiceTitan tokens expire by design; a small scenario refreshes and stores them on a schedule so nobody ever has to think about it.</p></li>
+      </ol>
+      <div class="flows reveal">
+        <div><p class="mono">New leads</p><p>TCPA consent decides the cadence: SMS + email for opted-in leads, manual tasks where consent is missing.</p></div>
+        <div><p class="mono">Follow up</p><p>Stage changes re-enroll the contact; six texts and three emails go out until someone replies.</p></div>
+        <div><p class="mono">Appointments</p><p>Fans out by service category, finds or creates the opportunity, then sends confirmation, 24-hour and 1-hour reminders.</p></div>
+      </div>
+      <p class="pipeline__also mono reveal">Also integrated: ServiceTitan · Housecall Pro · Jobber · Service Fusion</p>
+    </section>
+
+    <!-- ============ INTEGRATIONS & TOOLING ============ -->
+    <section class="section tools" id="integrations">
+      <div class="section__head reveal">
+        <p class="mono-label">04 / GoHighLevel &amp; Zapier integrations</p>
+        <h2 class="section__title wipe">When the tool can't, <em>I build it</em></h2>
+      </div>
+      <div class="tools__grid tools__grid--3">
+        <article class="tool reveal" data-tilt="5"><p class="mono">Sync daemon</p><h3>Mindbody → GoHighLevel sync</h3><p>Bookings, clients and classes flow from Mindbody into GHL on a schedule: no exports, no copy-paste, no missed records.</p><p class="tool__tags mono">Node.js · APIs · Scheduled runs</p></article>
+        <article class="tool reveal" data-tilt="5"><p class="mono">Chrome extension</p><h3>Group approvals → CRM, one click</h3><p>Adds a "Send to GHL" button next to Approve on Facebook Group member requests, capturing each member's answers into the CRM at approval time.</p><p class="tool__tags mono">DOM injection · GHL API</p></article>
+        <article class="tool reveal" data-tilt="5"><p class="mono">n8n</p><h3>Tilda forms → GHL, routed in n8n</h3><p>Tilda form webhooks land in n8n, get cleaned and routed into the right GoHighLevel pipelines.</p><p class="tool__tags mono">Tilda webhooks · GHL pipelines</p></article>
+        <article class="tool reveal" data-tilt="5"><p class="mono">Zapier · ARIVE</p><h3>ARIVE loans → GHL, deduped on arrival</h3><p>New loan applications from ARIVE arrive in GHL as clean contacts, deduplicated and tagged with their source.</p><p class="tool__tags mono">Contact dedupe · Source attribution</p></article>
+        <article class="tool reveal" data-tilt="5"><p class="mono">Zapier · ARIVE</p><h3>Loan stages, mirrored into the CRM</h3><p>Every loan stage, from application received through conditional approval, is routed to the matching CRM stage and workflow.</p><p class="tool__tags mono">Stage routing · Webhooks · Field mapping</p></article>
       </div>
     </section>
 
     <!-- ============ WORK ============ -->
     <section class="section work" id="work">
       <div class="section__head reveal">
-        <p class="mono-label">03 / Selected work</p>
-        <h2 class="section__title wipe">AI agents &amp; products I've <em>built</em></h2>
+        <p class="mono-label">05 / AI calling &amp; AI products</p>
+        <h2 class="section__title wipe">AI calling agents &amp; <em>AI products</em></h2>
       </div>
 
       <div class="work__list">
         <article class="project reveal">
+          <div data-tilt="4" class="project__visual project__visual--c" aria-hidden="true">
+            <div class="mock">
+              <div class="mock__bar"><i></i><i></i><i></i><small>callyniq · live call</small><span class="live"><i></i><span id="callTimer">00:00</span></span></div>
+              <div class="wave" aria-hidden="true"><i style="--d:0.0s"></i><i style="--d:0.1s"></i><i style="--d:0.2s"></i><i style="--d:0.3s"></i><i style="--d:0.4s"></i><i style="--d:0.5s"></i><i style="--d:0.6s"></i><i style="--d:0.7s"></i><i style="--d:0.8s"></i><i style="--d:0.0s"></i><i style="--d:0.1s"></i><i style="--d:0.2s"></i><i style="--d:0.3s"></i><i style="--d:0.4s"></i><i style="--d:0.5s"></i><i style="--d:0.6s"></i><i style="--d:0.7s"></i><i style="--d:0.8s"></i><i style="--d:0.0s"></i><i style="--d:0.1s"></i><i style="--d:0.2s"></i><i style="--d:0.3s"></i><i style="--d:0.4s"></i><i style="--d:0.5s"></i><i style="--d:0.6s"></i><i style="--d:0.7s"></i><i style="--d:0.8s"></i><i style="--d:0.0s"></i></div>
+              <div class="mock__chat" id="chat"></div>
+            </div>
+          </div>
+          <div class="project__info">
+            <p class="mono project__kicker">AI voice · Vapi · Telephony</p>
+            <h3>Callyniq</h3>
+            <p class="project__lede">An AI voice receptionist that answers calls, qualifies callers and books appointments, around the clock.</p>
+            <dl class="spec">
+              <div><dt class="mono">What it does</dt><dd>Makes sure no call goes unanswered: callers talk to an AI receptionist that understands what they need and gets them booked in.</dd></div>
+              <div><dt class="mono">How it works</dt><dd>Built on Vapi with telephony for natural voice conversations. During the call it qualifies the caller, routes the lead and writes the appointment straight to the calendar.</dd></div>
+            </dl>
+            <p class="mono spec__label">Highlights</p>
+            <ul class="project__points">
+              <li>Natural voice conversations on Vapi + telephony</li>
+              <li>Real-time lead qualification and routing</li>
+              <li>Appointments written straight to the calendar</li>
+            </ul>
+            <ul class="chips" aria-label="Built with"><li>Vapi</li><li>Telephony</li><li>Voice AI</li><li>Calendar booking</li></ul>
+          </div>
+        </article>
+
+        <article class="project project--flip reveal">
           <div data-tilt="4" class="project__visual project__visual--a" aria-hidden="true">
             <div class="mock">
               <div class="mock__bar"><i></i><i></i><i></i><small>wedoai sentinel · agent team</small><span class="mock__status"><i></i>4 agents online</span></div>
@@ -292,7 +366,7 @@
           </div>
         </article>
 
-        <article class="project project--flip reveal">
+        <article class="project reveal">
           <div data-tilt="4" class="project__visual project__visual--c" aria-hidden="true">
             <div class="mock mock--term">
               <div class="mock__bar"><i></i><i></i><i></i><small>nova · mcp server · cloudflare</small></div>
@@ -317,7 +391,7 @@
           </div>
         </article>
 
-        <article class="project reveal">
+        <article class="project project--flip reveal">
           <div data-tilt="4" class="project__visual project__visual--a" aria-hidden="true">
             <div class="mock">
               <div class="mock__bar"><i></i><i></i><i></i><small>subdesk · approval queue</small></div>
@@ -345,39 +419,13 @@
             <ul class="chips" aria-label="Built with"><li>Full-stack</li><li>AI copilot</li><li>Automation engine</li><li>White-label</li></ul>
           </div>
         </article>
-
-        <article class="project project--flip reveal">
-          <div data-tilt="4" class="project__visual project__visual--c" aria-hidden="true">
-            <div class="mock">
-              <div class="mock__bar"><i></i><i></i><i></i><small>callyniq · live call</small><span class="live"><i></i><span id="callTimer">00:00</span></span></div>
-              <div class="wave" aria-hidden="true"><i style="--d:0.0s"></i><i style="--d:0.1s"></i><i style="--d:0.2s"></i><i style="--d:0.3s"></i><i style="--d:0.4s"></i><i style="--d:0.5s"></i><i style="--d:0.6s"></i><i style="--d:0.7s"></i><i style="--d:0.8s"></i><i style="--d:0.0s"></i><i style="--d:0.1s"></i><i style="--d:0.2s"></i><i style="--d:0.3s"></i><i style="--d:0.4s"></i><i style="--d:0.5s"></i><i style="--d:0.6s"></i><i style="--d:0.7s"></i><i style="--d:0.8s"></i><i style="--d:0.0s"></i><i style="--d:0.1s"></i><i style="--d:0.2s"></i><i style="--d:0.3s"></i><i style="--d:0.4s"></i><i style="--d:0.5s"></i><i style="--d:0.6s"></i><i style="--d:0.7s"></i><i style="--d:0.8s"></i><i style="--d:0.0s"></i></div>
-              <div class="mock__chat" id="chat"></div>
-            </div>
-          </div>
-          <div class="project__info">
-            <p class="mono project__kicker">AI voice · Vapi · Telephony</p>
-            <h3>Callyniq</h3>
-            <p class="project__lede">An AI voice receptionist that answers calls, qualifies callers and books appointments, around the clock.</p>
-            <dl class="spec">
-              <div><dt class="mono">What it does</dt><dd>Makes sure no call goes unanswered: callers talk to an AI receptionist that understands what they need and gets them booked in.</dd></div>
-              <div><dt class="mono">How it works</dt><dd>Built on Vapi with telephony for natural voice conversations. During the call it qualifies the caller, routes the lead and writes the appointment straight to the calendar.</dd></div>
-            </dl>
-            <p class="mono spec__label">Highlights</p>
-            <ul class="project__points">
-              <li>Natural voice conversations on Vapi + telephony</li>
-              <li>Real-time lead qualification and routing</li>
-              <li>Appointments written straight to the calendar</li>
-            </ul>
-            <ul class="chips" aria-label="Built with"><li>Vapi</li><li>Telephony</li><li>Voice AI</li><li>Calendar booking</li></ul>
-          </div>
-        </article>
       </div>
     </section>
 
     <!-- ============ EXPERIENCE ============ -->
     <section class="section experience" id="experience">
       <div class="section__head reveal">
-        <p class="mono-label">04 / Experience</p>
+        <p class="mono-label">06 / Experience</p>
         <h2 class="section__title wipe">The <em>journey</em> so far</h2>
       </div>
       <ol class="timeline">
@@ -401,7 +449,7 @@
     <!-- ============ CONTACT ============ -->
     <section class="contact" id="contact">
       <div class="contact__inner reveal">
-        <p class="mono-label mono-label--light">05 / Contact</p>
+        <p class="mono-label mono-label--light">07 / Contact</p>
         <h2>Have a project in mind?<br /><em>Let's build it.</em></h2>
         <a class="contact__email" href="mailto:abdulmoeez2708@gmail.com">abdulmoeez2708@gmail.com <span aria-hidden="true">↗</span></a>
       </div>
@@ -413,6 +461,6 @@
     <a href="#top">Back to top ↑</a>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261226"></script>
 </body>
 </html>

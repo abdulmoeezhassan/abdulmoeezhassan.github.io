@@ -2,7 +2,7 @@
 
 > Founder of Voxilai. I help small businesses turn missed calls into booked appointments. I build AI automation systems, AI agents and follow-up workflows.
 
-Skills: AI Agents, multi-agent systems, MCP servers, Cloudflare Workers, vector search / RAG, full-stack (React, Next.js, Node.js), AI Automation, n8n, Make, Zapier, missed-call text-back, CRM follow-up automation.
+Skills: GoHighLevel, AI Automation, Zapier, Make, n8n, AI calling agents (Vapi + telephony), CRM follow-up automation, missed-call text-back, AI Agents, MCP servers, Cloudflare Workers, full-stack (React, Next.js, Node.js).
 
 ## Identity
 
@@ -13,10 +13,12 @@ Skills: AI Agents, multi-agent systems, MCP servers, Cloudflare Workers, vector 
 
 ## Projects
 
+- GoHighLevel x Make x ServiceTitan pipeline: HVAC lead pipeline from branching intake funnel and calendar booking in GoHighLevel to job creation and status sync in ServiceTitan via Make.
+- GoHighLevel and Zapier integrations: Mindbody to GoHighLevel sync, Facebook Group approvals to CRM (Chrome extension), Tilda forms to GoHighLevel via n8n, ARIVE loans to GoHighLevel via Zapier with dedupe and stage routing.
+- Callyniq: AI voice receptionist that answers calls, qualifies callers and books appointments (Vapi + telephony).
 - WedoAI Sentinel: Multi-agent AI system with sales, marketing, operations and client success agents that hand work to each other.
 - Nova: AI assistant with an MCP server deployed on Cloudflare, integrated with Gmail, Outlook, Asana and more, and a vector store built on Cloudflare Workers.
 - Subdesk: Agency workspace with a human-in-the-loop AI copilot, a visual automation engine and white-label theming.
-- Callyniq: AI voice receptionist that qualifies callers and books appointments.
 
 ## Optional
 
